@@ -10,6 +10,6 @@
   "bin": {"laconic": "./bin/laconic.mjs"},
   "engines": {"node": ">=20"},
   "scripts": {"test": "node --test tests/*.test.mjs", "check": "node bin/check.mjs"},
-  "files": ["bin/", "runtime/", "README.md", "SKILL.md", "LICENSE", "docs/", "references/", "examples/"],
-  "license": "MIT"
+  "files": ["bin/", "runtime/", "README.md", "SKILL.md", "LICENSE", "LICENSING.md", "LICENSE-MIT", "TRADEMARKS.md", "docs/", "references/", "examples/"],
+  "license": "MPL-2.0"
 }

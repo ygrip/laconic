@@ -149,4 +149,4 @@ The proposed `npx @ygrip/laconic setup` command requires publishing the npm pack
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[Mozilla Public License 2.0](LICENSE). See [licensing scope and notices](LICENSING.md) and [branding](TRADEMARKS.md).
